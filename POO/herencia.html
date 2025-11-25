@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Herencia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/herencia.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="herencia.html" class="active">Herencia</a>
+    <a href="polimorfismo.html">Polimorfismo</a>
+    <a href="encapsulamiento.html">Encapsulamiento</a>
+    <a href="abstraccion.html">Abstracción</a>
+</nav>
+
+
+<div class="card">
+
+    <h2>Herencia</h2>
+
+    <p>
+        La herencia es un pilar fundamental de la Programación Orientada a Objetos. 
+        Permite que una clase <strong>hija</strong> reutilice atributos y métodos de una clase 
+        <strong>padre</strong>, evitando duplicación de código y creando jerarquías claras.
+    </p>
+
+    <img src="https://media.licdn.com/dms/image/v2/D4D22AQG26-H-7HcckA/feedshare-shrink_800/feedshare-shrink_800/0/1711632949739?e=2147483647&v=beta&t=kgpTUHuDlZ2KTmC7vVI7STMRn5U91uo0iBrd1FKJ0a8" alt="Herencia">
+
+    <h3>Ejemplo básico</h3>
+
+    <div class="code-box">
+
+        <div>
+            <div class="label">Java</div>
+<pre>
+class Animal {
+    String nombre;
+
+    Animal(String nombre) {
+        this.nombre = nombre;
+    }
+
+    void comer() {
+        System.out.println(nombre + " está comiendo");
+    }
+}
+
+class Perro extends Animal {
+    Perro(String nombre) {
+        super(nombre);
+    }
+
+    void ladrar() {
+        System.out.println(nombre + " está ladrando");
+    }
+}
+</pre>
+        </div>
+
+        <div>
+            <div class="label">Python</div>
+<pre>
+class Animal:
+    def __init__(self, nombre):
+        self.nombre = nombre
+
+    def comer(self):
+        print(self.nombre, "está comiendo")
+
+class Perro(Animal):
+    def ladrar(self):
+        print(self.nombre, "está ladrando")
+
+p = Perro("Toby")
+p.comer()
+p.ladrar()
+</pre>
+        </div>
+
+    </div>
+
+
+    <h3>Herencia simple</h3>
+    <p>Una clase hija hereda solo de una clase padre.</p>
+<pre>
+class A:
+    pass
+
+class B(A):
+    pass
+</pre>
+
+    <h3>Herencia múltiple</h3>
+    <p>Una clase puede heredar de varias clases padre (Python lo permite).</p>
+<pre>
+class A: pass
+class B: pass
+
+class C(A, B):
+    pass
+</pre>
+
+    <h3>Herencia multinivel</h3>
+    <p>Una clase hereda de otra que ya heredó de una anterior.</p>
+<pre>
+class A: pass
+class B(A): pass
+class C(B): pass
+</pre>
+
+    <h3>Herencia jerárquica</h3>
+    <p>Varias clases hijas heredan de una clase padre.</p>
+<pre>
+class Animal: pass
+class Perro(Animal): pass
+class Gato(Animal): pass
+</pre>
+
+    <h3>Herencia híbrida</h3>
+    <p>Mezcla varios tipos de herencia.</p>
+<pre>
+class A: pass
+class B: pass
+class C(A): pass
+class D(B, C): pass
+</pre>
+
+    <h3>Explicación en video</h3>
+    <p>
+        <a href="https://www.youtube.com/watch?v=9NynVRpZzv4" target="_blank">Ver video</a>
+    </p>
+
+    <iframe 
+        src="https://www.youtube.com/embed/9NynVRpZzv4"
+        title="Video sobre herencia"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+</body>
+</html>
